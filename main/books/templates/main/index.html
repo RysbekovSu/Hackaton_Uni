@@ -1,0 +1,259 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RanobeHub</title>
+    <link href="https://fonts.googleapis.com/css?family=Lato:100,100italic,300,300italic,regular,italic,700,700italic,900,900italic" rel="stylesheet" />
+    <link rel="stylesheet" href="{% static 'main/css/reset.css' %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="{% static 'main/css/main.css' %}">
+        <link rel="stylesheet" href="{% static 'main/css/ranobe.css' %}">
+
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="{% url 'index' %}" class="logo header__logo">Ranobe<span>Hub</span></a>
+                <nav class="navbar header__navbar">
+                    <ul class="navbar__list">
+                        <li class="navbar__item">
+                            <svg width="32px" height="32px" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                viewBox="0 0 502.648 502.648" xml:space="preserve">
+                            <g>
+                                <g>
+                                    <g>
+                                        <circle fill="#ffffff" cx="250.399" cy="91.549" r="58.694"/>
+                                        <path fill="#ffffff" d="M455.861,253.028l-54.703-11.411c-18.637-3.904-37.037,4.638-46.765,19.824
+                                            c-9.448-4.853-19.608-9.038-30.415-12.511v-32.529c0.022-24.612-20.126-44.738-44.651-44.738h-55.933
+                                            c-24.655,0-44.716,20.126-44.716,44.738v32.701c-10.699,3.408-20.751,7.593-30.264,12.468
+                                            c-9.728-15.251-28.15-23.857-46.809-19.953l-54.747,11.411c-24.03,5.026-39.626,28.862-34.6,52.978l13.741,65.64
+                                            c4.983,24.051,28.84,39.647,52.892,34.621l17.321-3.624c8.671,12.813,20.665,24.569,36.023,34.621
+                                            c31.989,20.967,74.247,32.529,119.092,32.529c68.617,0,127.721-27.589,154.943-67.215l17.602,3.689
+                                            c24.03,5.004,47.887-10.57,52.87-34.621l13.762-65.64C495.508,281.89,479.912,258.054,455.861,253.028z M251.305,447.381
+                                            c-40.51,0-78.475-10.203-106.797-28.862c-9.707-6.342-17.753-13.395-24.202-20.945l13.266-2.783
+                                            c24.073-5.004,39.669-28.84,34.643-52.913l-12.317-59.018c7.183-3.861,14.733-7.248,22.757-10.138v10.764
+                                            c0,24.569,20.104,44.695,44.716,44.695h55.933c24.548,0,44.652-20.147,44.652-44.695v-11.325
+                                            c8.175,2.912,15.854,6.256,22.973,10.052L334.439,341.9c-4.983,24.073,10.591,47.909,34.664,52.913l13.395,2.804
+                                            C357.52,427.191,308.101,447.381,251.305,447.381z"/>
+                                        <circle fill="#ffffff" cx="443.954" cy="168.708" r="58.694"/>
+                                        <path fill="#ffffff" d="M70.736,226.172c31.752-6.644,52.029-37.77,45.471-69.501
+                                            c-6.687-31.709-37.749-52.072-69.523-45.428c-31.709,6.622-52.072,37.727-45.428,69.458
+                                            C7.879,212.453,38.984,232.795,70.736,226.172z"/>
+                                    </g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                                <g>
+                                </g>
+                            </g>
+                            </svg>
+                            <a href="#" class="navbar__link">Сообщество</a>
+                        </li>
+                        <li class="navbar__item">
+                            <svg width="32px" height="32px" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" fill="none">
+                            <path fill="#ffffff" fill-rule="evenodd" d="M4 9a5 5 0 1110 0A5 5 0 014 9zm5-7a7 7 0 104.2 12.6.999.999 0 00.093.107l3 3a1 1 0 001.414-1.414l-3-3a.999.999 0 00-.107-.093A7 7 0 009 2z"/>
+                            </svg>
+                            <a href="{% url 'search' %}" class="navbar__link">Поиск</a>
+                        </li>
+                        <li class="navbar__item">
+                            <a href="#" class="navbar__link header__profile profile">
+                                <div class="profile__img-wrapper">
+                                    <img src="{% static 'main/img/profile-default.png' %}" alt="profile image" class="profile__img">
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+            </div>
+        </div>
+    </header>
+
+    <main class="content">
+        <div class="container">
+            <div class="content__inner">
+                <section class="swiper lasts">
+                    <h2 class="lasts__title">Последние прочитанные</h2>
+                    <div class="swiper-wrapper">
+{% for book, chapters in books_with_chapters.items %}
+                        <a href="#" class="swiper-slide lasts__slide">
+                            <div class="lasts__slide-img-wrapper">
+                                <img class="lasts__slide-img" src="{{ book.cover.url }}" alt="ranobe poster">
+                            </div>
+                            <p class="lasts__slide-title">{{ book.name }}</p>
+                        </a>
+
+{% endfor %}
+                    </div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                </section>
+
+                {% for book, chapters in books_with_chapters.items %}
+
+    <main class="ranobe">
+        <div class="container">
+            <div class="ranobe__inner">
+                <div class="row">
+                    <aside>
+                        <div class="img-wrapper">
+                            <img src="https://com-x.life/uploads/posts/2024-01/3f3f_1.jpg" alt="poster">
+                        </div>
+                        <div class="info">
+                            <p class="author">Автор: <span>{{ book.author }}</span></p>
+                            <p class="year">Год: <span>{{ book.year }}</span></p>
+                            <p class="publisher">Издатель: <span>{{ book.publsiher }}</span></p>
+                            <p class="lang">Язык: <span>{{ book.lang }}</span></p>
+                            <p class="age">Возрастное ограничение: <span>{{ book.age }}</span></p>
+                            <p class="chapters">Главы: <span>{{ book.chapter_amount }}</span></p>
+                            <p class="chapters-read">Прочитанные главы: <span>{{ book.chapters_read }}</span></p>
+                        </div>
+                    </aside>
+                    <section class="description">
+                        <h2 class="title">{{ book.name }}</h2>
+
+                        <div class="tabs">
+                            <button class="tablinks" onclick="openTab(event, 'tab1')">Описание</button>
+                            <button class="tablinks" onclick="openTab(event, 'tab2')">Главы</button>
+                            <button class="tablinks" onclick="openTab(event, 'tab3')">Оценка</button>
+                        </div>
+
+                        <div id="tab1" class="tab-content active">
+                            <p>
+                                "Манга Синяя Тюрьма: Блю Лок | Blue Lock" является захватывающим и инновационным произведением в мире манги, которое привлекает внимание читателей своим уникальным подходом к изображению спорта, в частности футбола, и психологии персонажей. Сюжет разворачивается после проигрыша японской сборной на Чемпионате мира по футболу 2018 года, что становится толчком к разработке амбициозного проекта под названием "Блю Лок". Этот проект нацелен на "создание" выдающегося и эгоистичного нападающего, способного превзойти всех в мире футбола.
+
+                                Основная концепция манги заключается в том, что для выживания в условиях "Синей тюрьмы" участникам приходится идти на крайние меры, в том числе "пройтись по трупам остальных", что подчеркивает безжалостность и напряженность соревнований. Победитель в этом суровом испытании будет только один из 300 участников, что делает сюжет еще более интригующим и предсказуемым.
+
+                                Манга "Синяя Тюрьма: Блю Лок" отличается драматизмом, психологизмом и уникальным взглядом на спорт, особенно на футбол, показывая его с совершенно новой стороны. Жанровая принадлежность произведения включает в себя драму, психологию, сёнэн, спорт и триллер, что делает его привлекательным для широкого круга читателей.
+
+                                Манга была создана талантливыми авторами Канеширо Мунэюки (сценарий) и Геномура Юсукэ (художественное оформление), и выпускается издательствами Istari Comix и Kodansha. С момента своего появления в 2018 году, "Синяя Тюрьма: Блю Лок" завоевала внимание читателей и критиков, что подтверждается высокими оценками и положительными отзывами.
+
+                                Важно отметить, что "Синяя Тюрьма: Блю Лок" не просто манга о футболе, это история о выживании, соперничестве, эгоизме и стремлении к совершенству, которая заставляет читателей задуматься о многих аспектах жизни и спорта​​​​.
+                            </p>
+
+                            <div class="genres">
+                                <h4>Жанры</h4>
+                                <span class="genre">Фэнтези</span>
+                                <span class="genre">Фэнтези</span>
+                                <span class="genre">Фэнтези</span>
+                                <span class="genre">Фэнтези</span>
+                                <span class="genre">Фэнтези</span>
+                                <span class="genre">Фэнтези</span>
+                                <span class="genre">Фэнтези</span>
+                                <span class="genre">Фэнтези</span>
+                            </div>
+
+                            <div class="tags">
+                                <h4>Теги</h4>
+                                <span class="tag">Спорт</span>
+                                <span class="tag">Спорт</span>
+                                <span class="tag">Спорт</span>
+                                <span class="tag">Спорт</span>
+                                <span class="tag">Спорт</span>
+                                <span class="tag">Спорт</span>
+                                <span class="tag">Спорт</span>
+                            </div>
+                          </div>
+
+                          <div id="tab2" class="tab-content">
+                              {% for chapter in chapters %}
+                            <a href="{% url 'chapterRead' chapter.chapter_id %}"  class="chapter">
+                                <p style="{color:black}" class="number">{{ chapter.number }}</p>
+                                <p style="{color:black}" class="heading">{{ chapter.name }}</p>
+                                 {% if chapter.is_read %}
+                                <p style="{color:black}" class="read read-true">Прочитано</p>
+                {% else %}
+                                <p style="{color:black}" class="read read-false">Не прочитано</p>
+                {% endif %}
+                                {% endfor %}
+                            </a>
+
+
+                          </div>
+
+                          <div id="tab3" class="tab-content">
+                            <h3>Общая оценка</h3>
+                            <div class="rating">
+                                <p class="value">{{ book.rating }}</p>
+                                <svg fill="#000000" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                            viewBox="0 0 330 330" xml:space="preserve">
+                       <g>
+                           <path d="M165,0C74.019,0,0,74.019,0,165s74.019,165,165,165s165-74.019,165-165S255.981,0,165,0z M165,300
+                               c-74.439,0-135-60.561-135-135S90.561,30,165,30s135,60.561,135,135S239.439,300,165,300z"/>
+                           <path d="M247.157,128.196l-47.476-6.9l-21.23-43.019c-2.527-5.12-7.741-8.362-13.451-8.362s-10.924,3.242-13.451,8.362
+                               l-21.23,43.019l-47.476,6.9c-5.65,0.821-10.345,4.779-12.108,10.209c-1.765,5.43-0.293,11.391,3.796,15.376l34.353,33.486
+                               l-8.109,47.282c-0.965,5.628,1.349,11.315,5.968,14.671c4.618,3.355,10.741,3.799,15.797,1.142L165,228.039l42.462,22.323
+                               c2.195,1.154,4.592,1.723,6.979,1.723c0.017,0,0.033,0,0.05,0c8.271-0.015,14.972-6.725,14.972-15c0-1.152-0.13-2.274-0.375-3.352
+                               l-7.97-46.466l34.352-33.486c4.089-3.985,5.561-9.946,3.796-15.376C257.502,132.975,252.808,129.017,247.157,128.196z"/>
+                       </g>
+                                </svg>
+                            </div>
+                            <div class="my-rating">
+                                <h3>Моя оценка</h3>
+                                <form  method="post">
+                                      {% csrf_token %}
+                                    <select id="rating" name="rating">
+    {{ book.form.as_p }}
+
+                                      </select>
+                                      <button type="submit">Оценить</button>
+                                </form>
+
+
+                            </div>
+                          </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+{% endfor %}
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <p>INAI 2024</p>
+                <p>Privacy police</p>
+            </div>
+        </div>
+    </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="{% static 'main/js/script.js' %}"></script>
+<script src="{% static 'main/js/ranobe.js' %}"></script>
+
+</body>
+</html>

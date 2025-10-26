@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RanobeHub</title>
+    <link rel="stylesheet" href="{% static 'main/css/reset.css' %}">
+    <link href="https://fonts.googleapis.com/css?family=Lato:100,100italic,300,300italic,regular,italic,700,700italic,900,900italic" rel="stylesheet" />
+    <link rel="stylesheet" href="{% static 'main/css/register.css' %}">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="register">
+            <h1 class="register__title">Регистрация</h1>
+            <form method="post" class="register__form">
+                 {% csrf_token %}
+                 <label for="in1" data-key="cr_username" style="color:white"></label>
+                          <input id="in1" type="text"  placeholder="Введите никнейм"       name="username" class="register__input">
+
+                          <label for="in4" data-key="cr_username" style="color:white"> </label>
+                          <input id="in4" type="text"  placeholder="Введите имя"       name="name" class="register__input">
+
+                           <label for="in5"  data-key="cr_pas2" style="color:white">Введите email</label>
+                          <input id="in5" type="text"  placeholder="Введите email"   name="email" class="register__input">
+
+                          <label for="in2" data-key="cr_pas1" style="color:white">Выберите пароль</label>
+                          <input id="in2" type="text" placeholder="Выберите пароль"   name="password1" class="register__input">
+
+
+                          <label for="in3"  data-key="cr_pas2" style="color:white">Повторите пароль</label>
+                          <input id="in3" type="text" placeholder="Повторите пароль "  name="password2" class="register__input">
+                <div class="register__buttons">
+                    <button type="reset" class="register__btn clear">Очистить</button>
+                    <button type="submit" class="register__btn ">Регистрация</button>
+                </div>
+                <p class="register__text">У вас уже есть аккаунт? <a href="{% url 'login' %}">Войти</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
